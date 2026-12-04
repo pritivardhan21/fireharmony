@@ -1,5 +1,7 @@
 # FireHarmony
+![FireHarmony – harmonised MODIS/VIIRS burning-activity calendar](docs/screenshot.jpg)
 
+🌐 **Live app:** https://fireharmony-spaceapps.netlify.app/
 A burning-activity calendar for Punjab and Haryana (73.8–77.6°E, 27.6–32.6°N) built from NASA FIRMS MODIS and VIIRS active-fire hotspots. Built for the NASA Space Apps Challenge 2026, challenge "Harmonization of MODIS and VIIRS Hot Spots", Panaji local event.
 
 ## What it does
